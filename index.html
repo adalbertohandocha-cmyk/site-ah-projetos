@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AH Projetos | Engenharia Mecânica</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--azul:#0ea5e9;
+--amarelo:#facc15;
+--escuro:#020617;
+--cinza:#0f172a;
+--claro:#e5e7eb;
+}
+
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:linear-gradient(180deg,#020617,#0f172a);
+color:var(--claro);
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(2,6,23,0.9);
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-family:'Orbitron';
+font-size:24px;
+font-weight:bold;
+background:linear-gradient(180deg,var(--azul),var(--amarelo));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav a{
+color:var(--claro);
+margin-left:25px;
+text-decoration:none;
+font-weight:600;
+}
+
+nav a:hover{
+color:var(--amarelo);
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+radial-gradient(circle at center, rgba(14,165,233,0.15), transparent),
+url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+}
+
+.hero h1{
+font-size:60px;
+font-family:'Orbitron';
+margin:0;
+}
+
+.hero span{
+background:linear-gradient(180deg,var(--azul),var(--amarelo));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+color:#94a3b8;
+}
+
+.button{
+margin-top:30px;
+padding:15px 40px;
+border:none;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+border-radius:6px;
+background:linear-gradient(90deg,var(--azul),var(--amarelo));
+color:#020617;
+}
+
+section{
+padding:100px 40px;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+font-family:'Orbitron';
+font-size:36px;
+margin-bottom:40px;
+background:linear-gradient(180deg,var(--azul),var(--amarelo));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:linear-gradient(145deg,#020617,#0f172a);
+padding:30px;
+border-radius:10px;
+border:1px solid rgba(255,255,255,0.05);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:var(--azul);
+}
+
+.card h3{
+margin-top:0;
+}
+
+.portfolio img{
+width:100%;
+border-radius:10px;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#020617;
+color:#64748b;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">AH PROJETOS</div>
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#portfolio">Portfólio</a>
+<a href="#sobre">Sobre</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<h1><span>Projetos Mecânicos</span><br>Profissionais</h1>
+
+<p>
+Especialista em AutoCAD, HVAC, Chaparia e Desenvolvimento Industrial
+</p>
+
+<button class="button" onclick="window.open('https://wa.me/5541997621967')">
+Solicitar Orçamento
+</button>
+
+</section>
+
+<section id="servicos">
+
+<h2>Serviços</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Projetos AutoCAD</h3>
+<p>Desenhos técnicos completos para fabricação industrial.</p>
+</div>
+
+<div class="card">
+<h3>Projetos HVAC</h3>
+<p>Evaporadores, condensadores e sistemas completos.</p>
+</div>
+
+<div class="card">
+<h3>Modelagem 3D</h3>
+<p>CREO, Inventor e desenvolvimento completo.</p>
+</div>
+
+<div class="card">
+<h3>Engenharia de Produto</h3>
+<p>Projeto completo desde conceito até fabricação.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h2>Portfólio</h2>
+
+<div class="grid portfolio">
+
+<img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1565514020179-026b92b2d5c1?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80">
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2>Sobre</h2>
+
+<p>
+Mais de 23 anos de experiência em engenharia mecânica.
+Especialista em desenvolvimento de equipamentos HVAC.
+Experiência multinacional na Trane Technologies.
+</p>
+
+</section>
+
+<section id="contato">
+
+<h2>Contato</h2>
+
+<p>
+WhatsApp: (41) 99762-1967<br>
+Email: adalberto.handocha@gmail.com<br>
+Curitiba - PR
+</p>
+
+<button class="button" onclick="window.open('https://wa.me/5541997621967')">
+Falar no WhatsApp
+</button>
+
+</section>
+
+<footer>
+
+© 2026 AH Projetos Mecânicos | Engenharia Mecânica Profissional
+
+</footer>
+
+</body>
+</html>
